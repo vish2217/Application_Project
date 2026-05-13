@@ -1,0 +1,340 @@
+
+> crm-app@0.0.0 build
+> ng build
+
+[33m???[39m Building...
+[32m???[39m Building...
+Application bundle generation failed. [3.348 seconds] - 2026-02-26T21:07:57.137Z
+
+node.exe : 
+[1m[33m[33m??? [43;
+33m[[43;30mWARNING[43
+;33m][0m 
+[1mDeprecation[0m 
+[1m[35m[plugin 
+angular-sass][0m
+At C:\Program Files\nod
+ejs\npm.ps1:29 char:3
++   & $NODE_EXE 
+$NPM_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: ([1m[33m[33   
+ m?...gular-sass][    
+0m:String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+
+    
+src/styles.scss:1:8:
+[37m      1 ??? 
+@import [32m[37m"tail
+windcss";
+        ???         
+[32m^[0m
+
+
+  Sass @import rules 
+are deprecated and 
+will be removed in 
+Dart Sass 3.0.0.
+  
+  More info and 
+automated migrator: [4
+mhttps://sass-lang.com/
+d/import[0m
+
+  The plugin 
+"angular-sass" was 
+triggered by this 
+import
+
+    angular:styles/glob
+al:styles:1:8:
+[37m      1 ??? 
+@import [32m'src/style
+s.scss'[37m;
+        ???         [3
+2m~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31
+m[[41;97mERROR[41;31m
+][0m [1mTS2307: 
+Cannot find module '@an
+gular/cdk/drag-drop' 
+or its corresponding 
+type declarations.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/op
+portunities/kanban-boar
+d/kanban-board.componen
+t.ts:3:136:
+[37m      3 ??? ..., 
+CdkDropListGroup, 
+CdkDragPreview } from 
+[32m'@angular/cdk/drag-
+drop'[37m;
+        ???            
+                       
+           [32m~~~~~~~
+~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mNG1010: 'imports' 
+must be an array of 
+components, 
+directives, pipes, or 
+NgModules.
+  Value could not be 
+determined 
+statically.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/op
+portunities/kanban-boar
+d/kanban-board.componen
+t.ts:21:26:
+[37m      21 ???   
+imports: 
+[CommonModule, [32mDra
+gDropModule[37m, 
+CdkDrag, CdkDropList, 
+Cd...
+         ???           
+                
+[32m~~~~~~~~~~~~~~[0m
+
+  Unknown reference.
+
+    src/app/features/op
+portunities/kanban-boar
+d/kanban-board.componen
+t.ts:21:26:
+[37m      21 ???   
+imports: 
+[CommonModule, [32mDra
+gDropModule[37m, 
+CdkDrag, CdkDropList, 
+Cd...
+         ???           
+                
+[32m~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mNG1010: 'imports' 
+must be an array of 
+components, 
+directives, pipes, or 
+NgModules.
+  Value could not be 
+determined 
+statically.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/op
+portunities/kanban-boar
+d/kanban-board.componen
+t.ts:21:42:
+[37m      21 ??? 
+...mmonModule, 
+DragDropModule, 
+[32mCdkDrag[37m, 
+CdkDropList, 
+CdkDropListGr...
+         ???           
+                     
+[32m~~~~~~~[0m
+
+  Unknown reference.
+
+    src/app/features/op
+portunities/kanban-boar
+d/kanban-board.componen
+t.ts:21:42:
+[37m      21 ??? 
+...mmonModule, 
+DragDropModule, 
+[32mCdkDrag[37m, 
+CdkDropList, 
+CdkDropListGr...
+         ???           
+                     
+[32m~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mNG1010: 'imports' 
+must be an array of 
+components, 
+directives, pipes, or 
+NgModules.
+  Value could not be 
+determined 
+statically.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/op
+portunities/kanban-boar
+d/kanban-board.componen
+t.ts:21:51:
+[37m      21 ??? ... 
+DragDropModule, 
+CdkDrag, 
+[32mCdkDropList[37m, 
+CdkDropListGroup, 
+CdkDra...
+         ???           
+                   
+[32m~~~~~~~~~~~[0m
+
+  Unknown reference.
+
+    src/app/features/op
+portunities/kanban-boar
+d/kanban-board.componen
+t.ts:21:51:
+[37m      21 ??? ... 
+DragDropModule, 
+CdkDrag, 
+[32mCdkDropList[37m, 
+CdkDropListGroup, 
+CdkDra...
+         ???           
+                   
+[32m~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mNG1010: 'imports' 
+must be an array of 
+components, 
+directives, pipes, or 
+NgModules.
+  Value could not be 
+determined 
+statically.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/op
+portunities/kanban-boar
+d/kanban-board.componen
+t.ts:21:64:
+[37m      21 ??? 
+...opModule, CdkDrag, 
+CdkDropList, [32mCdkDr
+opListGroup[37m, 
+CdkDragPreview],
+         ???           
+                       
+  [32m~~~~~~~~~~~~~~~~
+[0m
+
+  Unknown reference.
+
+    src/app/features/op
+portunities/kanban-boar
+d/kanban-board.componen
+t.ts:21:64:
+[37m      21 ??? 
+...opModule, CdkDrag, 
+CdkDropList, [32mCdkDr
+opListGroup[37m, 
+CdkDragPreview],
+         ???           
+                       
+  [32m~~~~~~~~~~~~~~~~
+[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mNG1010: 'imports' 
+must be an array of 
+components, 
+directives, pipes, or 
+NgModules.
+  Value could not be 
+determined 
+statically.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/op
+portunities/kanban-boar
+d/kanban-board.componen
+t.ts:21:82:
+[37m      21 ??? 
+...opModule, CdkDrag, 
+CdkDropList, 
+CdkDropListGroup, [32m
+CdkDragPreview[37m],
+         ???           
+                       
+                    
+[32m~~~~~~~~~~~~~~[0m
+
+  Unknown reference.
+
+    src/app/features/op
+portunities/kanban-boar
+d/kanban-board.componen
+t.ts:21:82:
+[37m      21 ??? 
+...opModule, CdkDrag, 
+CdkDropList, 
+CdkDropListGroup, [32m
+CdkDragPreview[37m],
+         ???           
+                       
+                    
+[32m~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mCould not resolve "
+@angular/cdk/drag-drop"
+[0m
+
+    src/app/features/op
+portunities/kanban-boar
+d/kanban-board.componen
+t.ts:3:136:
+[37m      3 ??? ..., 
+CdkDropListGroup, 
+CdkDragPreview } from 
+[32m'@angular/cdk/drag-
+drop'[37m;
+        ???            
+                       
+           [32m~~~~~~~
+~~~~~~~~~~~~~~~~~[0m
+
+  You can mark the 
+path "@angular/cdk/drag
+-drop" as external to 
+exclude it from the 
+bundle, which will 
+remove this error and 
+leave the unresolved 
+path in the bundle.
+
+[39m[22m

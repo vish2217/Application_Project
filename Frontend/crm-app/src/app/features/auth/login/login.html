@@ -1,0 +1,57 @@
+<div class="auth-container">
+    <div class="auth-glass-card">
+        <div class="auth-header">
+            <div class="logo">
+                <i class="fa-solid fa-cloud-bolt text-primary"></i>
+                <span>CRM Enterprise</span>
+            </div>
+            <h2>Welcome Back</h2>
+            <p>Enter your credentials to access your account</p>
+        </div>
+
+        <form [formGroup]="loginForm" (ngSubmit)="onSubmit()" class="auth-form">
+            <div class="alert alert-danger" *ngIf="errorMessage">
+                <i class="fa-solid fa-circle-exclamation me-2"></i> {{ errorMessage }}
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <div class="input-icon-wrapper">
+                    <i class="fa-regular fa-envelope"></i>
+                    <input type="email" id="email" formControlName="email" class="form-control"
+                        placeholder="john@example.com">
+                </div>
+                <div class="validation-error"
+                    *ngIf="loginForm.get('email')?.touched && loginForm.get('email')?.invalid">
+                    Please enter a valid email address.
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <div class="input-icon-wrapper">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password" id="password" formControlName="password" class="form-control"
+                        placeholder="••••••••">
+                </div>
+                <div class="validation-error"
+                    *ngIf="loginForm.get('password')?.touched && loginForm.get('password')?.invalid">
+                    Password is required.
+                </div>
+            </div>
+
+            <div class="form-actions">
+                <a href="#" class="forgot-password">Forgot password?</a>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block" [disabled]="loading">
+                <span *ngIf="!loading">Sign In</span>
+                <span *ngIf="loading"><i class="fa-solid fa-spinner fa-spin me-2"></i> Signing in...</span>
+            </button>
+        </form>
+
+        <div class="auth-footer">
+            <p>Don't have an account? <a routerLink="/register">Sign up now</a></p>
+        </div>
+    </div>
+</div>

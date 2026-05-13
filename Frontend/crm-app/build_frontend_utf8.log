@@ -1,0 +1,1098 @@
+﻿
+> crm-app@0.0.0 build
+> ng build
+
+[33mΓ¥»[39m Building...
+[32mΓ£ö[39m Building...
+Application bundle generation failed. [6.303 seconds] - 2026-03-08T10:31:22.831Z
+
+node.exe : 
+[1m[31m[31mX [41;31
+m[[41;97mERROR[41;31m
+][0m [1mTS2307: 
+Cannot find module '@an
+gular/material/icon' 
+or its corresponding 
+type declarations.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+At C:\Program Files\nod
+ejs\npm.ps1:29 char:3
++   & $NODE_EXE 
+$NPM_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: ([1m[31m[31   
+ mX...r-compiler][    
+0m:String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+
+    src/app/features/ca
+lendar/calendar-page/ca
+lendar-page.component.t
+s:3:30:
+[37m      3 Γöé 
+import { MatIconModule 
+} from [32m'@angular/m
+aterial/icon'[37m;
+        Γò╡            
+                   [32
+m~~~~~~~~~~~~~~~~~~~~~~
+~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mTS2307: Cannot 
+find module '@angular/m
+aterial/button' or its 
+corresponding type 
+declarations.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/ca
+lendar/calendar-page/ca
+lendar-page.component.t
+s:4:32:
+[37m      4 Γöé 
+import { 
+MatButtonModule } from 
+[32m'@angular/material
+/button'[37m;
+        Γò╡            
+                     [
+32m~~~~~~~~~~~~~~~~~~~~
+~~~~~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mNG1010: 'imports' 
+must be an array of 
+components, 
+directives, pipes, or 
+NgModules.
+  Value could not be 
+determined 
+statically.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/ca
+lendar/calendar-page/ca
+lendar-page.component.t
+s:11:28:
+[37m      11 Γöé     
+imports: 
+[CommonModule, [32mMat
+IconModule[37m, 
+MatButtonModule],
+         Γò╡           
+                  
+[32m~~~~~~~~~~~~~[0m
+
+  Unknown reference.
+
+    src/app/features/ca
+lendar/calendar-page/ca
+lendar-page.component.t
+s:11:28:
+[37m      11 Γöé     
+imports: 
+[CommonModule, [32mMat
+IconModule[37m, 
+MatButtonModule],
+         Γò╡           
+                  
+[32m~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mNG1010: 'imports' 
+must be an array of 
+components, 
+directives, pipes, or 
+NgModules.
+  Value could not be 
+determined 
+statically.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/ca
+lendar/calendar-page/ca
+lendar-page.component.t
+s:11:43:
+[37m      11 Γöé     
+imports: 
+[CommonModule, 
+MatIconModule, [32mMat
+ButtonModule[37m],
+         Γò╡           
+                       
+          [32m~~~~~~~~
+~~~~~~~[0m
+
+  Unknown reference.
+
+    src/app/features/ca
+lendar/calendar-page/ca
+lendar-page.component.t
+s:11:43:
+[37m      11 Γöé     
+imports: 
+[CommonModule, 
+MatIconModule, [32mMat
+ButtonModule[37m],
+         Γò╡           
+                       
+          [32m~~~~~~~~
+~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mTS2307: Cannot 
+find module '@angular/m
+aterial/icon' or its 
+corresponding type 
+declarations.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/da
+shboard/components/my-t
+asks-widget/my-tasks-wi
+dget.component.ts:3:30:
+[37m      3 Γöé 
+import { MatIconModule 
+} from [32m'@angular/m
+aterial/icon'[37m;
+        Γò╡            
+                   [32
+m~~~~~~~~~~~~~~~~~~~~~~
+~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mTS2307: Cannot 
+find module '@angular/m
+aterial/button' or its 
+corresponding type 
+declarations.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/da
+shboard/components/my-t
+asks-widget/my-tasks-wi
+dget.component.ts:4:32:
+[37m      4 Γöé 
+import { 
+MatButtonModule } from 
+[32m'@angular/material
+/button'[37m;
+        Γò╡            
+                     [
+32m~~~~~~~~~~~~~~~~~~~~
+~~~~~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mNG1010: 'imports' 
+must be an array of 
+components, 
+directives, pipes, or 
+NgModules.
+  Value could not be 
+determined 
+statically.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/da
+shboard/components/my-t
+asks-widget/my-tasks-wi
+dget.component.ts:11:28
+:
+[37m      11 Γöé     
+imports: 
+[CommonModule, [32mMat
+IconModule[37m, 
+MatButtonModule],
+         Γò╡           
+                  
+[32m~~~~~~~~~~~~~[0m
+
+  Unknown reference.
+
+    src/app/features/da
+shboard/components/my-t
+asks-widget/my-tasks-wi
+dget.component.ts:11:28
+:
+[37m      11 Γöé     
+imports: 
+[CommonModule, [32mMat
+IconModule[37m, 
+MatButtonModule],
+         Γò╡           
+                  
+[32m~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mNG1010: 'imports' 
+must be an array of 
+components, 
+directives, pipes, or 
+NgModules.
+  Value could not be 
+determined 
+statically.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/da
+shboard/components/my-t
+asks-widget/my-tasks-wi
+dget.component.ts:11:43
+:
+[37m      11 Γöé     
+imports: 
+[CommonModule, 
+MatIconModule, [32mMat
+ButtonModule[37m],
+         Γò╡           
+                       
+          [32m~~~~~~~~
+~~~~~~~[0m
+
+  Unknown reference.
+
+    src/app/features/da
+shboard/components/my-t
+asks-widget/my-tasks-wi
+dget.component.ts:11:43
+:
+[37m      11 Γöé     
+imports: 
+[CommonModule, 
+MatIconModule, [32mMat
+ButtonModule[37m],
+         Γò╡           
+                       
+          [32m~~~~~~~~
+~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mNG2012: Component 
+imports must be 
+standalone components, 
+directives, pipes, or 
+must be NgModules.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/le
+ads/lead-list/lead-list
+.component.ts:14:105:
+[37m      14 Γöé 
+...FormComponent, Entit
+yDetailsComponent, [32
+mActivityTimelineCompon
+ent[37m],
+         Γò╡           
+                       
+         [32m~~~~~~~~~
+~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mTS2307: Cannot 
+find module '@angular/m
+aterial/dialog' or its 
+corresponding type 
+declarations.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/shared/comp
+onents/activity-form/ac
+tivity-form.component.t
+s:3:63:
+[37m      3 Γöé ...A, 
+MatDialogRef, 
+MatDialogModule } from 
+[32m'@angular/material
+/dialog'[37m;
+        Γò╡            
+                       
+         [32m~~~~~~~~~
+~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mTS2307: Cannot 
+find module '@angular/m
+aterial/form-field' or 
+its corresponding type 
+declarations.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/shared/comp
+onents/activity-form/ac
+tivity-form.component.t
+s:4:35:
+[37m      4 Γöé 
+import { 
+MatFormFieldModule } 
+from [32m'@angular/mat
+erial/form-field'[37m;
+        Γò╡            
+                       
+ [32m~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mTS2307: Cannot 
+find module '@angular/m
+aterial/input' or its 
+corresponding type 
+declarations.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/shared/comp
+onents/activity-form/ac
+tivity-form.component.t
+s:5:31:
+[37m      5 Γöé 
+import { 
+MatInputModule } from 
+[32m'@angular/material/
+input'[37m;
+        Γò╡            
+                    [3
+2m~~~~~~~~~~~~~~~~~~~~~
+~~~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mTS2307: Cannot 
+find module '@angular/m
+aterial/button' or its 
+corresponding type 
+declarations.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/shared/comp
+onents/activity-form/ac
+tivity-form.component.t
+s:6:32:
+[37m      6 Γöé 
+import { 
+MatButtonModule } from 
+[32m'@angular/material
+/button'[37m;
+        Γò╡            
+                     [
+32m~~~~~~~~~~~~~~~~~~~~
+~~~~~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mTS2307: Cannot 
+find module '@angular/m
+aterial/datepicker' or 
+its corresponding type 
+declarations.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/shared/comp
+onents/activity-form/ac
+tivity-form.component.t
+s:7:36:
+[37m      7 Γöé 
+import { 
+MatDatepickerModule } 
+from [32m'@angular/mat
+erial/datepicker'[37m;
+        Γò╡            
+                       
+  [32m~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mTS2307: Cannot 
+find module '@angular/m
+aterial/core' or its 
+corresponding type 
+declarations.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/shared/comp
+onents/activity-form/ac
+tivity-form.component.t
+s:8:36:
+[37m      8 Γöé 
+import { 
+MatNativeDateModule } 
+from [32m'@angular/mat
+erial/core'[37m;
+        Γò╡            
+                       
+  [32m~~~~~~~~~~~~~~~~
+~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mNG2003: No 
+suitable injection 
+token for parameter 
+'dialogRef' of class 'A
+ctivityFormComponent'.
+  Consider using the 
+@Inject decorator to 
+specify an injection 
+token.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/shared/comp
+onents/activity-form/ac
+tivity-form.component.t
+s:37:15:
+[37m      37 Γöé      
+   public 
+[32mdialogRef[37m: Ma
+tDialogRef<ActivityForm
+Component>,
+         Γò╡           
+     [32m~~~~~~~~~[0m
+
+  This type does not 
+have a value, so it 
+cannot be used as 
+injection token.
+
+    src/app/shared/comp
+onents/activity-form/ac
+tivity-form.component.t
+s:37:26:
+[37m      37 Γöé      
+   public dialogRef: [
+32mMatDialogRef<Activit
+yFormComponent>[37m,
+         Γò╡           
+                [32m~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mTS2307: Cannot 
+find module '@angular/m
+aterial/button' or its 
+corresponding type 
+declarations.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/shared/comp
+onents/activity-timelin
+e/activity-timeline.com
+ponent.ts:3:32:
+[37m      3 Γöé 
+import { 
+MatButtonModule } from 
+[32m'@angular/material
+/button'[37m;
+        Γò╡            
+                     [
+32m~~~~~~~~~~~~~~~~~~~~
+~~~~~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mTS2307: Cannot 
+find module '@angular/m
+aterial/icon' or its 
+corresponding type 
+declarations.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/shared/comp
+onents/activity-timelin
+e/activity-timeline.com
+ponent.ts:4:30:
+[37m      4 Γöé 
+import { MatIconModule 
+} from [32m'@angular/m
+aterial/icon'[37m;
+        Γò╡            
+                   [32
+m~~~~~~~~~~~~~~~~~~~~~~
+~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mTS2307: Cannot 
+find module '@angular/m
+aterial/dialog' or its 
+corresponding type 
+declarations.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/shared/comp
+onents/activity-timelin
+e/activity-timeline.com
+ponent.ts:5:43:
+[37m      5 Γöé 
+import { MatDialog, 
+MatDialogModule } from 
+[32m'@angular/material
+/dialog'[37m;
+        Γò╡            
+                       
+         [32m~~~~~~~~~
+~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mTS2307: Cannot 
+find module '@angular/m
+aterial/menu' or its 
+corresponding type 
+declarations.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/shared/comp
+onents/activity-timelin
+e/activity-timeline.com
+ponent.ts:6:30:
+[37m      6 Γöé 
+import { MatMenuModule 
+} from [32m'@angular/m
+aterial/menu'[37m;
+        Γò╡            
+                   [32
+m~~~~~~~~~~~~~~~~~~~~~~
+~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mNG2003: No 
+suitable injection 
+token for parameter 
+'dialog' of class 'Acti
+vityTimelineComponent'.
+  Consider using the 
+@Inject decorator to 
+specify an injection 
+token.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/shared/comp
+onents/activity-timelin
+e/activity-timeline.com
+ponent.ts:31:16:
+[37m      31 Γöé      
+   private 
+[32mdialog[37m: 
+MatDialog
+         Γò╡           
+      [32m~~~~~~[0m
+
+  This type does not 
+have a value, so it 
+cannot be used as 
+injection token.
+
+    src/app/shared/comp
+onents/activity-timelin
+e/activity-timeline.com
+ponent.ts:31:24:
+[37m      31 Γöé      
+   private dialog: 
+[32mMatDialog[37m
+         Γò╡           
+              
+[32m~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mTS7006: Parameter 
+'result' implicitly 
+has an 'any' type.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/shared/comp
+onents/activity-timelin
+e/activity-timeline.com
+ponent.ts:68:42:
+[37m      68 Γöé      
+   dialogRef.afterClose
+d().subscribe([32mresu
+lt[37m => {
+         Γò╡           
+                       
+         
+[32m~~~~~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mCould not resolve "
+@angular/material/icon"
+[0m
+
+    src/app/features/ca
+lendar/calendar-page/ca
+lendar-page.component.t
+s:3:30:
+[37m      3 Γöé 
+import { MatIconModule 
+} from [32m'@angular/m
+aterial/icon'[37m;
+        Γò╡            
+                   [32
+m~~~~~~~~~~~~~~~~~~~~~~
+~~[0m
+
+  You can mark the 
+path "@angular/material
+/icon" as external to 
+exclude it from the 
+bundle, which will 
+remove this error and 
+leave the unresolved 
+path in the bundle.
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mCould not resolve "
+@angular/material/butto
+n"[0m
+
+    src/app/features/ca
+lendar/calendar-page/ca
+lendar-page.component.t
+s:4:32:
+[37m      4 Γöé 
+import { 
+MatButtonModule } from 
+[32m'@angular/material
+/button'[37m;
+        Γò╡            
+                     [
+32m~~~~~~~~~~~~~~~~~~~~
+~~~~~~[0m
+
+  You can mark the 
+path "@angular/material
+/button" as external 
+to exclude it from the 
+bundle, which will 
+remove this error and 
+leave the unresolved 
+path in the bundle.
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mCould not resolve "
+@angular/material/icon"
+[0m
+
+    src/app/features/da
+shboard/components/my-t
+asks-widget/my-tasks-wi
+dget.component.ts:3:30:
+[37m      3 Γöé 
+import { MatIconModule 
+} from [32m'@angular/m
+aterial/icon'[37m;
+        Γò╡            
+                   [32
+m~~~~~~~~~~~~~~~~~~~~~~
+~~[0m
+
+  You can mark the 
+path "@angular/material
+/icon" as external to 
+exclude it from the 
+bundle, which will 
+remove this error and 
+leave the unresolved 
+path in the bundle.
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mCould not resolve "
+@angular/material/butto
+n"[0m
+
+    src/app/features/da
+shboard/components/my-t
+asks-widget/my-tasks-wi
+dget.component.ts:4:32:
+[37m      4 Γöé 
+import { 
+MatButtonModule } from 
+[32m'@angular/material
+/button'[37m;
+        Γò╡            
+                     [
+32m~~~~~~~~~~~~~~~~~~~~
+~~~~~~[0m
+
+  You can mark the 
+path "@angular/material
+/button" as external 
+to exclude it from the 
+bundle, which will 
+remove this error and 
+leave the unresolved 
+path in the bundle.
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mCould not resolve "
+@angular/material/dialo
+g"[0m
+
+    src/app/shared/comp
+onents/activity-form/ac
+tivity-form.component.t
+s:3:63:
+[37m      3 Γöé ...A, 
+MatDialogRef, 
+MatDialogModule } from 
+[32m'@angular/material
+/dialog'[37m;
+        Γò╡            
+                       
+         [32m~~~~~~~~~
+~~~~~~~~~~~~~~~~~[0m
+
+  You can mark the 
+path "@angular/material
+/dialog" as external 
+to exclude it from the 
+bundle, which will 
+remove this error and 
+leave the unresolved 
+path in the bundle.
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mCould not resolve "
+@angular/material/form-
+field"[0m
+
+    src/app/shared/comp
+onents/activity-form/ac
+tivity-form.component.t
+s:4:35:
+[37m      4 Γöé 
+import { 
+MatFormFieldModule } 
+from [32m'@angular/mat
+erial/form-field'[37m;
+        Γò╡            
+                       
+ [32m~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~[0m
+
+  You can mark the 
+path "@angular/material
+/form-field" as 
+external to exclude it 
+from the bundle, which 
+will remove this error 
+and leave the 
+unresolved path in the 
+bundle.
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mCould not resolve "
+@angular/material/input
+"[0m
+
+    src/app/shared/comp
+onents/activity-form/ac
+tivity-form.component.t
+s:5:31:
+[37m      5 Γöé 
+import { 
+MatInputModule } from 
+[32m'@angular/material/
+input'[37m;
+        Γò╡            
+                    [3
+2m~~~~~~~~~~~~~~~~~~~~~
+~~~~[0m
+
+  You can mark the 
+path "@angular/material
+/input" as external to 
+exclude it from the 
+bundle, which will 
+remove this error and 
+leave the unresolved 
+path in the bundle.
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mCould not resolve "
+@angular/material/butto
+n"[0m
+
+    src/app/shared/comp
+onents/activity-form/ac
+tivity-form.component.t
+s:6:32:
+[37m      6 Γöé 
+import { 
+MatButtonModule } from 
+[32m'@angular/material
+/button'[37m;
+        Γò╡            
+                     [
+32m~~~~~~~~~~~~~~~~~~~~
+~~~~~~[0m
+
+  You can mark the 
+path "@angular/material
+/button" as external 
+to exclude it from the 
+bundle, which will 
+remove this error and 
+leave the unresolved 
+path in the bundle.
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mCould not resolve "
+@angular/material/datep
+icker"[0m
+
+    src/app/shared/comp
+onents/activity-form/ac
+tivity-form.component.t
+s:7:36:
+[37m      7 Γöé 
+import { 
+MatDatepickerModule } 
+from [32m'@angular/mat
+erial/datepicker'[37m;
+        Γò╡            
+                       
+  [32m~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~[0m
+
+  You can mark the 
+path "@angular/material
+/datepicker" as 
+external to exclude it 
+from the bundle, which 
+will remove this error 
+and leave the 
+unresolved path in the 
+bundle.
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mCould not resolve "
+@angular/material/core"
+[0m
+
+    src/app/shared/comp
+onents/activity-form/ac
+tivity-form.component.t
+s:8:36:
+[37m      8 Γöé 
+import { 
+MatNativeDateModule } 
+from [32m'@angular/mat
+erial/core'[37m;
+        Γò╡            
+                       
+  [32m~~~~~~~~~~~~~~~~
+~~~~~~~~[0m
+
+  You can mark the 
+path "@angular/material
+/core" as external to 
+exclude it from the 
+bundle, which will 
+remove this error and 
+leave the unresolved 
+path in the bundle.
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mCould not resolve "
+@angular/material/butto
+n"[0m
+
+    src/app/shared/comp
+onents/activity-timelin
+e/activity-timeline.com
+ponent.ts:3:32:
+[37m      3 Γöé 
+import { 
+MatButtonModule } from 
+[32m'@angular/material
+/button'[37m;
+        Γò╡            
+                     [
+32m~~~~~~~~~~~~~~~~~~~~
+~~~~~~[0m
+
+  You can mark the 
+path "@angular/material
+/button" as external 
+to exclude it from the 
+bundle, which will 
+remove this error and 
+leave the unresolved 
+path in the bundle.
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mCould not resolve "
+@angular/material/icon"
+[0m
+
+    src/app/shared/comp
+onents/activity-timelin
+e/activity-timeline.com
+ponent.ts:4:30:
+[37m      4 Γöé 
+import { MatIconModule 
+} from [32m'@angular/m
+aterial/icon'[37m;
+        Γò╡            
+                   [32
+m~~~~~~~~~~~~~~~~~~~~~~
+~~[0m
+
+  You can mark the 
+path "@angular/material
+/icon" as external to 
+exclude it from the 
+bundle, which will 
+remove this error and 
+leave the unresolved 
+path in the bundle.
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mCould not resolve "
+@angular/material/dialo
+g"[0m
+
+    src/app/shared/comp
+onents/activity-timelin
+e/activity-timeline.com
+ponent.ts:5:43:
+[37m      5 Γöé 
+import { MatDialog, 
+MatDialogModule } from 
+[32m'@angular/material
+/dialog'[37m;
+        Γò╡            
+                       
+         [32m~~~~~~~~~
+~~~~~~~~~~~~~~~~~[0m
+
+  You can mark the 
+path "@angular/material
+/dialog" as external 
+to exclude it from the 
+bundle, which will 
+remove this error and 
+leave the unresolved 
+path in the bundle.
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mCould not resolve "
+@angular/material/menu"
+[0m
+
+    src/app/shared/comp
+onents/activity-timelin
+e/activity-timeline.com
+ponent.ts:6:30:
+[37m      6 Γöé 
+import { MatMenuModule 
+} from [32m'@angular/m
+aterial/menu'[37m;
+        Γò╡            
+                   [32
+m~~~~~~~~~~~~~~~~~~~~~~
+~~[0m
+
+  You can mark the 
+path "@angular/material
+/menu" as external to 
+exclude it from the 
+bundle, which will 
+remove this error and 
+leave the unresolved 
+path in the bundle.
+
+[39m[22m

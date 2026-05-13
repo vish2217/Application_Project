@@ -1,0 +1,144 @@
+<!-- Docs Header -->
+<div class="bg-slate-900 border-b border-slate-800 text-white sticky top-[72px] z-30">
+    <div class="container mx-auto px-6 py-4 flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <h1 class="text-xl font-bold flex items-center gap-2"><i class="fa-solid fa-book-open text-indigo-400"></i>
+            SalesNexus Developer Docs</h1>
+        <div class="relative w-full md:w-96 text-slate-900">
+            <i class="fa-solid fa-search absolute left-3 top-1/2 transform -translate-y-1/2 text-slate-400 text-sm"></i>
+            <input type="text" placeholder="Search documentation..."
+                class="w-full pl-9 pr-3 py-2 bg-slate-800 border border-slate-700 rounded-lg text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm">
+            <div class="absolute right-2 top-1/2 transform -translate-y-1/2 flex items-center gap-1">
+                <kbd class="px-1.5 py-0.5 bg-slate-700 text-slate-300 rounded text-xs font-mono">⌘</kbd>
+                <kbd class="px-1.5 py-0.5 bg-slate-700 text-slate-300 rounded text-xs font-mono">K</kbd>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container mx-auto flex flex-col md:flex-row relative">
+    <!-- Sidebar Navigation -->
+    <aside
+        class="w-full md:w-64 flex-shrink-0 md:border-r border-slate-200 bg-slate-50 md:min-h-[calc(100vh-130px)] md:sticky md:top-[140px] overflow-y-auto py-8 px-6">
+        <nav class="space-y-8">
+            <div>
+                <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-3">Getting Started</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#"
+                            class="block text-indigo-600 font-medium bg-indigo-50 px-3 py-1.5 rounded-md -mx-3">Introduction</a>
+                    </li>
+                    <li><a href="#"
+                            class="block text-slate-600 hover:text-indigo-600 transition px-3 py-1.5 -mx-3">Quickstart
+                            Guide</a></li>
+                    <li><a href="#"
+                            class="block text-slate-600 hover:text-indigo-600 transition px-3 py-1.5 -mx-3">Authentication</a>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-3">CRM Setup</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#"
+                            class="block text-slate-600 hover:text-indigo-600 transition px-3 py-1.5 -mx-3">Importing
+                            Contacts</a></li>
+                    <li><a href="#"
+                            class="block text-slate-600 hover:text-indigo-600 transition px-3 py-1.5 -mx-3">Custom
+                            Fields</a></li>
+                    <li><a href="#"
+                            class="block text-slate-600 hover:text-indigo-600 transition px-3 py-1.5 -mx-3">Pipeline
+                            Stages</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-3">Features</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#"
+                            class="block text-slate-600 hover:text-indigo-600 transition px-3 py-1.5 -mx-3">Email
+                            Syncing</a></li>
+                    <li><a href="#" class="block text-slate-600 hover:text-indigo-600 transition px-3 py-1.5 -mx-3">Task
+                            Management</a></li>
+                    <li><a href="#"
+                            class="block text-slate-600 hover:text-indigo-600 transition px-3 py-1.5 -mx-3">Reporting</a>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-3">API Reference</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#" class="block text-slate-600 hover:text-indigo-600 transition px-3 py-1.5 -mx-3">REST
+                            APIs</a></li>
+                    <li><a href="#"
+                            class="block text-slate-600 hover:text-indigo-600 transition px-3 py-1.5 -mx-3">Webhooks</a>
+                    </li>
+                    <li><a href="#" class="block text-slate-600 hover:text-indigo-600 transition px-3 py-1.5 -mx-3">Rate
+                            Limits</a></li>
+                </ul>
+            </div>
+        </nav>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="flex-grow py-12 px-6 md:px-12 xl:px-20 max-w-4xl bg-white">
+        <div class="prose prose-slate prose-indigo max-w-none">
+            <span class="text-indigo-600 font-bold tracking-wide text-sm uppercase mb-2 block">Getting Started</span>
+            <h1 class="text-4xl font-extrabold text-slate-900 mb-6">Introduction to SalesNexus</h1>
+            <p class="text-lg text-slate-600 mb-8">Welcome to the SalesNexus documentation. Whether you are setting up your
+                workspace for the first time or building a custom integration using our API, you'll find everything you
+                need right here.</p>
+
+            <hr class="my-8 border-slate-200">
+
+            <h2 class="text-2xl font-bold text-slate-900 mt-10 mb-4">What is SalesNexus?</h2>
+            <p class="text-slate-600 mb-6">SalesNexus is a modern customer relationship management platform designed
+                specifically for fast-growing B2B companies. It centralizes your customer data, visualizes your sales
+                pipeline, and automates your repetitive tasks, allowing your team to focus exclusively on closing deals.
+            </p>
+
+            <h2 class="text-2xl font-bold text-slate-900 mt-10 mb-4">Popular Guides</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+                <a href="#"
+                    class="block p-4 border border-slate-200 rounded-xl hover:border-indigo-400 hover:shadow-md transition">
+                    <h3 class="text-lg font-bold text-slate-900 mb-1 flex items-center gap-2"><i
+                            class="fa-solid fa-users text-indigo-500"></i> Import Data</h3>
+                    <p class="text-sm text-slate-500">Learn how to migrate your existing contacts from CSV or other
+                        CRMs.</p>
+                </a>
+                <a href="#"
+                    class="block p-4 border border-slate-200 rounded-xl hover:border-indigo-400 hover:shadow-md transition">
+                    <h3 class="text-lg font-bold text-slate-900 mb-1 flex items-center gap-2"><i
+                            class="fa-solid fa-layer-group text-indigo-500"></i> Setup Pipelines</h3>
+                    <p class="text-sm text-slate-500">Configure your deal stages to match your exact sales process.</p>
+                </a>
+                <a href="#"
+                    class="block p-4 border border-slate-200 rounded-xl hover:border-indigo-400 hover:shadow-md transition">
+                    <h3 class="text-lg font-bold text-slate-900 mb-1 flex items-center gap-2"><i
+                            class="fa-solid fa-code text-indigo-500"></i> API Quickstart</h3>
+                    <p class="text-sm text-slate-500">Authenticate requests and make your first REST API call in 5
+                        minutes.</p>
+                </a>
+                <a href="#"
+                    class="block p-4 border border-slate-200 rounded-xl hover:border-indigo-400 hover:shadow-md transition">
+                    <h3 class="text-lg font-bold text-slate-900 mb-1 flex items-center gap-2"><i
+                            class="fa-solid fa-bolt text-indigo-500"></i> Webhook Triggers</h3>
+                    <p class="text-sm text-slate-500">Listen for events and trigger external actions automatically.</p>
+                </a>
+            </div>
+
+            <div class="bg-indigo-50 border border-indigo-100 rounded-xl p-6 mb-8">
+                <h3 class="text-lg font-bold text-indigo-900 mb-2 flex items-center gap-2"><i
+                        class="fa-solid fa-circle-info text-indigo-500"></i> Need developer support?</h3>
+                <p class="text-sm text-indigo-800">If you're building a custom integration and getting stuck, reach out
+                    to our dedicated API success team. Active enterprise customers get priority routing.</p>
+                <button
+                    class="mt-4 px-4 py-2 bg-indigo-600 text-white rounded shadow-sm text-sm font-bold hover:bg-indigo-700 transition">Contact
+                    API Support</button>
+            </div>
+
+            <div class="flex justify-between items-center py-6 border-t border-slate-200 mt-12">
+                <span class="text-slate-400 text-sm">Last updated: Oct 20, 2026</span>
+                <a href="#"
+                    class="px-4 py-2 border border-slate-200 text-slate-700 rounded-lg text-sm font-bold hover:bg-slate-50 transition flex items-center gap-2">Next:
+                    Quickstart Guide <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </main>
+</div>

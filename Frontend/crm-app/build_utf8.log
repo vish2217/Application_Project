@@ -1,0 +1,172 @@
+﻿
+> crm-app@0.0.0 build
+> ng build
+
+[33mΓ¥»[39m Building...
+[32mΓ£ö[39m Building...
+Application bundle generation failed. [8.133 seconds] - 2026-03-30T10:33:01.846Z
+
+node.exe : 
+[1m[31m[31mX [41;31
+m[[41;97mERROR[41;31m
+][0m [1mTS2307: 
+Cannot find module '../
+../shared/components/ch
+atbot/chatbot.component
+' or its corresponding 
+type declarations.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+At C:\Program Files\nod
+ejs\npm.ps1:29 char:3
++   & $NODE_EXE 
+$NPM_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: ([1m[31m[31   
+ mX...r-compiler][    
+0m:String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+
+    src/app/core/layout
+/main-layout/main-layou
+t.component.ts:6:33:
+[37m      6 Γöé 
+...mponent } from [32m
+'../../shared/component
+s/chatbot/chatbot.compo
+nent'[37m;
+        Γò╡            
+       [32m~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mNG1010: 'imports' 
+must be an array of 
+components, 
+directives, pipes, or 
+NgModules.
+  Value could not be 
+determined 
+statically.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/core/layout
+/main-layout/main-layou
+t.component.ts:11:75:
+[37m      11 Γöé 
+...outerModule, 
+SidebarComponent, 
+HeaderComponent, [32mC
+hatbotComponent[37m],
+         Γò╡           
+                       
+                  [32m
+~~~~~~~~~~~~~~~~[0m
+
+  Unknown reference.
+
+    src/app/core/layout
+/main-layout/main-layou
+t.component.ts:11:75:
+[37m      11 Γöé 
+...outerModule, 
+SidebarComponent, 
+HeaderComponent, [32mC
+hatbotComponent[37m],
+         Γò╡           
+                       
+                  [32m
+~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mTS2729: Property 
+'chatbotService' is 
+used before its 
+initialization.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/shared/comp
+onents/chatbot/chatbot.
+component.ts:110:19:
+[37m      110 Γöé   
+messages$ = this.[32mc
+hatbotService[37m.mess
+ages$;
+          Γò╡          
+          
+[32m~~~~~~~~~~~~~~[0m
+
+  'chatbotService' is 
+declared here.
+
+    src/app/shared/comp
+onents/chatbot/chatbot.
+component.ts:112:14:
+[37m      112 Γöé   co
+nstructor([32mprivate 
+chatbotService: 
+ChatbotService[37m) {}
+          Γò╡          
+     [32m~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mTS2307: Cannot 
+find module 'src/enviro
+nments/environment' or 
+its corresponding type 
+declarations.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/shared/comp
+onents/chatbot/chatbot.
+service.ts:5:28:
+[37m      5 Γöé 
+import { environment } 
+from [32m'src/environm
+ents/environment'[37m;
+        Γò╡            
+                 [32m~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~[0m
+
+
+[31mX [41;31m[[41;97
+mERROR[41;31m][0m 
+[1mCould not resolve "
+../../shared/components
+/chatbot/chatbot.compon
+ent"[0m
+
+    src/app/core/layout
+/main-layout/main-layou
+t.component.ts:6:33:
+[37m      6 Γöé 
+...mponent } from [32m
+'../../shared/component
+s/chatbot/chatbot.compo
+nent'[37m;
+        Γò╡            
+       [32m~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m

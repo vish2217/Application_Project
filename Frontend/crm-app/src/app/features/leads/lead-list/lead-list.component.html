@@ -1,0 +1,62 @@
+<div class="h-full animate-fade-in relative">
+    <!-- Decorative element -->
+    <div
+        class="absolute top-0 right-0 w-[400px] h-[400px] bg-primary-400/5 blur-[100px] rounded-full pointer-events-none mix-blend-multiply">
+    </div>
+
+    <div class="sm:flex sm:items-center justify-between mb-10 relative z-10">
+        <div class="sm:flex-auto">
+            <div class="flex items-center gap-4 mb-2">
+                <div class="p-3 bg-primary-50 rounded-2xl text-primary-600 shadow-sm border border-primary-100/50">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                            d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                    </svg>
+                </div>
+                <h1 class="text-3xl font-black text-gray-900 font-display tracking-tight">Leads Management</h1>
+            </div>
+            <p class="mt-2 text-sm text-gray-500 font-medium ml-14">
+                Keep track of all prospective clients and leads in one place.
+            </p>
+        </div>
+        <div class="mt-4 sm:mt-0 sm:ml-16 sm:flex-none">
+            <button type="button" (click)="openCreateModal()"
+                class="inline-flex items-center justify-center rounded-2xl border border-transparent bg-primary-600 px-6 py-3 text-sm font-bold text-white shadow-soft hover:bg-primary-700 hover:shadow-lg hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2 transition-all duration-300 active:translate-y-0 shadow-primary-500/30">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 opacity-90" viewBox="0 0 20 20"
+                    fill="currentColor">
+                    <path fill-rule="evenodd"
+                        d="M10 3a1 1 0 011 1v5h5a1 1 0 110 2h-5v5a1 1 0 11-2 0v-5H4a1 1 0 110-2h5V4a1 1 0 011-1z"
+                        clip-rule="evenodd" />
+                </svg>
+                Add New Lead
+            </button>
+        </div>
+    </div>
+
+    <div class="relative z-10">
+        <app-data-table [columns]="leadColumns" [data]="leads" [totalItems]="leads.length" [currentPage]="currentPage"
+            (pageChange)="onPageChange($event)" (onRowClick)="handleRowAction($event)">
+        </app-data-table>
+    </div>
+</div>
+
+<!-- Create Lead Modal -->
+<app-modal [isOpen]="isCreateModalOpen" [title]="'Create New Lead'" (onClose)="closeCreateModal()">
+    <app-lead-form (onSave)="handleSave($event)"></app-lead-form>
+    <div footer></div>
+</app-modal>
+
+<!-- Edit Lead Modal -->
+<app-modal [isOpen]="isEditModalOpen" [title]="'Edit Lead'" (onClose)="closeEditModal()">
+    <app-lead-form *ngIf="editLead" [lead]="editLead" (onSave)="handleUpdate($event)"></app-lead-form>
+    <div footer></div>
+</app-modal>
+
+<!-- Details Modal -->
+<app-modal [isOpen]="isDetailsModalOpen" [title]="'Lead Details'" (onClose)="closeDetailsModal()">
+    <app-entity-details *ngIf="selectedLead" [title]="selectedLead.firstName + ' ' + selectedLead.lastName"
+        [subtitle]="selectedLead.company" [fields]="leadFields" (onEdit)="onEditLead()">
+        <app-activity-timeline [leadId]="selectedLead.id"></app-activity-timeline>
+    </app-entity-details>
+    <div footer></div>
+</app-modal>

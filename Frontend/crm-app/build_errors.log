@@ -1,0 +1,17 @@
+﻿[33mΓ¥»[39m Building...
+[32mΓ£ö[39m Building...
+[1mInitial chunk files[22m  [2m | [22m[1mNames[22m        [2m | [22m [1mRaw size[22m[2m | [22m[1mEstimated transfer size[22m
+[32mmain-JVU7IDDX.js[39m     [2m | [22m[2mmain[22m         [2m | [22m[36m849.24 kB[39m[2m | [22m              [36m160.88 kB[39m
+[32mchunk-U5H2U5QM.js[39m    [2m | [22m[2m-[22m            [2m | [22m[36m173.33 kB[39m[2m | [22m               [36m50.62 kB[39m
+[32mstyles-BY2AZBUQ.css[39m  [2m | [22m[2mstyles[22m       [2m | [22m [36m76.05 kB[39m[2m | [22m                [36m8.66 kB[39m
+[32mpolyfills-DOYHMSTV.js[39m[2m | [22m[2mpolyfills[22m    [2m | [22m [36m35.73 kB[39m[2m | [22m               [36m11.58 kB[39m
+
+[1m [22m                    [2m | [22m[1mInitial total[22m[2m | [22m  [1m1.13 MB[22m[2m | [22m              [1m231.75 kB[22m
+
+[1mLazy chunk files[22m     [2m | [22m[1mNames[22m        [2m | [22m [1mRaw size[22m[2m | [22m[1mEstimated transfer size[22m
+[32mchunk-5D22R6DG.js[39m    [2m | [22m[2mbrowser[22m      [2m | [22m [36m67.75 kB[39m[2m | [22m               [36m17.74 kB[39m
+
+Application bundle generation complete. [10.044 seconds] - 2026-03-08T10:57:59.456Z
+
+Output location: E:\application project\Crm.Enterprise\Frontend\crm-app\dist\crm-app
+

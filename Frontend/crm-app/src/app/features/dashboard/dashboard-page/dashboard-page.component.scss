@@ -1,0 +1,151 @@
+:host {
+    display: block;
+    min-height: calc(100vh - 88px);
+    background-color: #0b1120; // slate-950
+    color: #e2e8f0;
+}
+
+/* ========================
+   BUTTONS (DARK SYSTEM)
+======================== */
+
+.primary-btn {
+    @apply px-5 py-2.5 rounded-xl text-sm font-medium bg-primary-600 hover:bg-primary-500 text-white transition-all duration-200;
+}
+
+.secondary-btn {
+    @apply px-5 py-2.5 rounded-xl text-sm font-medium bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 transition-all duration-200;
+}
+
+/* ========================
+   CARD SYSTEM
+======================== */
+
+.glass-card {
+    @apply bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl;
+}
+
+.dark-card {
+    @apply bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl;
+}
+
+.card-header,
+.card-header-dark {
+    @apply flex items-center justify-between mb-6;
+}
+
+/* ========================
+   METRIC CARD
+======================== */
+
+.metric-card {
+    @apply bg-slate-900 border border-slate-800 rounded-2xl p-6 transition-all duration-200 hover:border-slate-600;
+}
+
+.metric-label {
+    @apply text-xs uppercase tracking-wider text-slate-400 mb-2;
+}
+
+.metric-value {
+    @apply text-2xl font-semibold text-white;
+}
+
+.metric-icon {
+    @apply p-3 rounded-xl bg-slate-800 border border-slate-700;
+}
+
+.metric-glow {
+    display: none;
+}
+
+/* ========================
+   TREND
+======================== */
+
+.trend-pill {
+    @apply text-xs px-3 py-1 rounded-full font-medium;
+}
+
+.trend-up {
+    @apply bg-emerald-500/10 text-emerald-400;
+}
+
+.trend-down {
+    @apply bg-rose-500/10 text-rose-400;
+}
+
+/* ========================
+   ACTIVITY
+======================== */
+
+.activity-row {
+    @apply flex items-start gap-4 py-4 hover:bg-slate-800/60 transition px-3 rounded-xl;
+}
+
+.avatar {
+    @apply w-10 h-10 rounded-xl border border-slate-700;
+}
+
+.activity-text {
+    @apply text-sm text-slate-300;
+}
+
+.activity-time {
+    @apply text-xs text-slate-500 mt-1;
+}
+
+.highlight-link {
+    @apply font-medium text-primary-400 hover:text-primary-300 cursor-pointer;
+}
+
+.category-pill {
+    @apply text-xs px-3 py-1 bg-slate-800 text-slate-400 rounded-full uppercase;
+}
+
+/* ========================
+   TASKS
+======================== */
+
+.task-count {
+    @apply text-xs bg-slate-800 px-3 py-1 rounded-full text-slate-300;
+}
+
+.task-row {
+    @apply flex items-start gap-3 p-3 bg-slate-800/60 hover:bg-slate-800 rounded-xl transition;
+}
+
+.priority-dot {
+    @apply w-2.5 h-2.5 rounded-full mt-2;
+}
+
+.task-title {
+    @apply text-sm font-medium text-slate-200;
+}
+
+.task-time {
+    @apply text-xs text-slate-500 mt-1;
+}
+
+.dark-btn {
+    @apply w-full mt-6 py-2.5 bg-slate-800 hover:bg-slate-700 rounded-xl text-sm font-medium text-slate-200 transition;
+}
+
+/* ========================
+   PIPELINE
+======================== */
+
+.progress-bar {
+    @apply w-full bg-slate-800 rounded-full h-2 overflow-hidden;
+}
+
+.progress-fill {
+    @apply h-full rounded-full bg-primary-500 transition-all duration-700;
+}
+
+.stat-label {
+    @apply text-xs text-slate-500 uppercase mb-1;
+}
+
+.stat-value {
+    @apply text-xl font-semibold text-white;
+}

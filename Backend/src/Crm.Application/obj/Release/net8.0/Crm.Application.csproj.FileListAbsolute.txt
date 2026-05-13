@@ -1,0 +1,15 @@
+E:\application project\Crm.Enterprise\Backend\src\Crm.Application\bin\Release\net8.0\Crm.Application.deps.json
+E:\application project\Crm.Enterprise\Backend\src\Crm.Application\bin\Release\net8.0\Crm.Application.dll
+E:\application project\Crm.Enterprise\Backend\src\Crm.Application\bin\Release\net8.0\Crm.Application.pdb
+E:\application project\Crm.Enterprise\Backend\src\Crm.Application\bin\Release\net8.0\Crm.Domain.dll
+E:\application project\Crm.Enterprise\Backend\src\Crm.Application\bin\Release\net8.0\Crm.Domain.pdb
+E:\application project\Crm.Enterprise\Backend\src\Crm.Application\obj\Release\net8.0\Crm.Application.csproj.AssemblyReference.cache
+E:\application project\Crm.Enterprise\Backend\src\Crm.Application\obj\Release\net8.0\Crm.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\application project\Crm.Enterprise\Backend\src\Crm.Application\obj\Release\net8.0\Crm.Application.AssemblyInfoInputs.cache
+E:\application project\Crm.Enterprise\Backend\src\Crm.Application\obj\Release\net8.0\Crm.Application.AssemblyInfo.cs
+E:\application project\Crm.Enterprise\Backend\src\Crm.Application\obj\Release\net8.0\Crm.Application.csproj.CoreCompileInputs.cache
+E:\application project\Crm.Enterprise\Backend\src\Crm.Application\obj\Release\net8.0\Crm.Appl.0E56A027.Up2Date
+E:\application project\Crm.Enterprise\Backend\src\Crm.Application\obj\Release\net8.0\Crm.Application.dll
+E:\application project\Crm.Enterprise\Backend\src\Crm.Application\obj\Release\net8.0\refint\Crm.Application.dll
+E:\application project\Crm.Enterprise\Backend\src\Crm.Application\obj\Release\net8.0\Crm.Application.pdb
+E:\application project\Crm.Enterprise\Backend\src\Crm.Application\obj\Release\net8.0\ref\Crm.Application.dll

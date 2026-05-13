@@ -1,0 +1,81 @@
+<div class="auth-container">
+    <div class="auth-glass-card">
+        <div class="auth-header">
+            <div class="logo">
+                <i class="fa-solid fa-cloud-bolt text-primary"></i>
+                <span>CRM Enterprise</span>
+            </div>
+            <h2>Create an Account</h2>
+            <p>Join us to start managing your customer relationships</p>
+        </div>
+
+        <form [formGroup]="registerForm" (ngSubmit)="onSubmit()" class="auth-form">
+            <div class="alert alert-danger" *ngIf="errorMessage">
+                <i class="fa-solid fa-circle-exclamation me-2"></i> {{ errorMessage }}
+            </div>
+
+            <div class="form-row">
+                <div class="form-group half-width">
+                    <label for="firstName">First Name</label>
+                    <div class="input-icon-wrapper">
+                        <i class="fa-regular fa-user"></i>
+                        <input type="text" id="firstName" formControlName="firstName" class="form-control"
+                            placeholder="John">
+                    </div>
+                    <div class="validation-error"
+                        *ngIf="registerForm.get('firstName')?.touched && registerForm.get('firstName')?.invalid">
+                        First name is required.
+                    </div>
+                </div>
+
+                <div class="form-group half-width">
+                    <label for="lastName">Last Name</label>
+                    <div class="input-icon-wrapper">
+                        <i class="fa-regular fa-user"></i>
+                        <input type="text" id="lastName" formControlName="lastName" class="form-control"
+                            placeholder="Doe">
+                    </div>
+                    <div class="validation-error"
+                        *ngIf="registerForm.get('lastName')?.touched && registerForm.get('lastName')?.invalid">
+                        Last name is required.
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <div class="input-icon-wrapper">
+                    <i class="fa-regular fa-envelope"></i>
+                    <input type="email" id="email" formControlName="email" class="form-control"
+                        placeholder="john@example.com">
+                </div>
+                <div class="validation-error"
+                    *ngIf="registerForm.get('email')?.touched && registerForm.get('email')?.invalid">
+                    Please enter a valid email address.
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <div class="input-icon-wrapper">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password" id="password" formControlName="password" class="form-control"
+                        placeholder="••••••••">
+                </div>
+                <div class="validation-error"
+                    *ngIf="registerForm.get('password')?.touched && registerForm.get('password')?.invalid">
+                    Password must be at least 6 characters.
+                </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block mt-4" [disabled]="loading">
+                <span *ngIf="!loading">Sign Up</span>
+                <span *ngIf="loading"><i class="fa-solid fa-spinner fa-spin me-2"></i> Creating account...</span>
+            </button>
+        </form>
+
+        <div class="auth-footer">
+            <p>Already have an account? <a routerLink="/login">Log in</a></p>
+        </div>
+    </div>
+</div>

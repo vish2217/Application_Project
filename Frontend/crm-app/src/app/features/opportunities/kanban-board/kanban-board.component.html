@@ -1,0 +1,108 @@
+<div class="h-full flex flex-col animate-fade-in relative z-10">
+
+    <div class="mb-10 flex flex-col sm:flex-row justify-between sm:items-end px-2 gap-6">
+        <div>
+            <h1 class="text-4xl font-black text-gray-900 font-display tracking-tight text-gradient">Sales Pipeline</h1>
+            <p class="text-sm text-gray-500 mt-2 font-medium">Manage and accelerate deal progress through drag-and-drop
+                stages.</p>
+        </div>
+        <button (click)="openCreateModal()"
+            class="bg-primary-600 hover:bg-primary-700 text-white px-6 py-3 rounded-2xl font-bold text-sm transition-all shadow-primary-500/30 shadow-lg active:scale-95 flex items-center hover:-translate-y-0.5">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 opacity-90" viewBox="0 0 20 20"
+                fill="currentColor">
+                <path fill-rule="evenodd"
+                    d="M10 3a1 1 0 011 1v5h5a1 1 0 110 2h-5v5a1 1 0 11-2 0v-5H4a1 1 0 110-2h5V4a1 1 0 011-1z"
+                    clip-rule="evenodd" />
+            </svg>
+            New Opportunity
+        </button>
+    </div>
+
+    <div class="flex-1 overflow-x-auto overflow-y-hidden pb-8 custom-scrollbar">
+        <div class="flex h-full gap-6 min-w-max items-start px-2 py-2" cdkDropListGroup>
+
+            <div *ngFor="let stage of stages"
+                class="w-80 flex flex-col max-h-full glass rounded-[24px] border border-white/60">
+
+                <div
+                    class="px-6 py-5 flex justify-between items-center border-b border-gray-100/50 bg-white/40 rounded-t-[24px]">
+                    <div class="flex items-center gap-2">
+                        <div class="w-2.5 h-2.5 rounded-full"
+                            [ngClass]="{'bg-blue-400': stage.name === 'Prospecting', 'bg-amber-400': stage.name === 'Qualification', 'bg-purple-400': stage.name === 'Proposal', 'bg-orange-400': stage.name === 'Negotiation', 'bg-emerald-400': stage.name === 'Closed'}">
+                        </div>
+                        <h3 class="font-black text-gray-800 text-xs uppercase tracking-widest">{{ stage.name }}</h3>
+                    </div>
+                    <span
+                        class="bg-gray-100/80 text-gray-600 text-xs font-black px-3 py-1 rounded-full shadow-inner border border-gray-200/50">
+                        {{ stage.items.length }}
+                    </span>
+                </div>
+
+                <div class="flex-1 p-3 overflow-y-auto space-y-4 min-h-[300px] custom-scrollbar" cdkDropList
+                    [cdkDropListData]="stage.items" (cdkDropListDropped)="drop($event)">
+
+                    <div *ngFor="let item of stage.items" cdkDrag (click)="openDetails(item)"
+                        class="bg-white p-5 rounded-2xl shadow-sm border border-gray-100 cursor-grab hover:shadow-xl hover:border-primary-200 transition-all duration-300 relative group active:cursor-grabbing hover:-translate-y-1">
+
+                        <div class="absolute top-0 left-0 w-1 h-full rounded-l-2xl"
+                            [ngClass]="{'bg-emerald-400': item.probability > 0.7, 'bg-amber-400': item.probability <= 0.7 && item.probability > 0.3, 'bg-rose-400': item.probability <= 0.3}">
+                        </div>
+
+                        <div class="flex justify-between items-start mb-2 pl-2">
+                            <h4
+                                class="text-sm font-black text-gray-900 group-hover:text-primary-600 transition-colors leading-tight">
+                                {{ item.name }}
+                            </h4>
+                        </div>
+
+                        <div class="text-[10px] text-gray-400 mb-5 font-bold uppercase tracking-widest pl-2 truncate">{{
+                            item.accountName || 'No Account' }}</div>
+
+                        <div class="flex justify-between items-end pl-2">
+                            <div>
+                                <p class="text-[9px] text-gray-400 uppercase tracking-widest font-black mb-1">Value</p>
+                                <span
+                                    class="font-black text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg text-sm border border-emerald-100/50">{{
+                                    item.amount | currency }}</span>
+                            </div>
+
+                            <div class="flex -space-x-2">
+                                <div
+                                    class="h-8 w-8 rounded-xl bg-gradient-to-br from-primary-50 to-primary-100 border border-white shadow-sm flex items-center justify-center text-[10px] font-black text-primary-700 uppercase group-hover:scale-110 transition-transform">
+                                    {{ item.name.substring(0, 2) }}
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Custom Drag Preview to match the premium feel -->
+                        <div *cdkDragPreview
+                            class="bg-white p-5 rounded-2xl shadow-2xl border-2 border-primary-400 opacity-95 w-80 rotate-2 scale-105">
+                            <div class="absolute top-0 left-0 w-1 h-full rounded-l-2xl bg-primary-400"></div>
+                            <h4 class="text-sm font-black text-gray-900 pl-2">{{ item.name }}</h4>
+                            <div class="text-[10px] text-gray-400 mb-4 font-bold uppercase tracking-widest pl-2 mt-1">{{
+                                item.accountName || 'No Account' }}</div>
+                            <span class="font-black text-emerald-700 pl-2 text-lg">{{ item.amount | currency }}</span>
+                        </div>
+                    </div>
+
+                    <div *ngIf="stage.items.length === 0"
+                        class="h-32 border-2 border-dashed border-gray-200/60 rounded-2xl flex flex-col items-center justify-center text-gray-400 bg-white/20">
+                        <svg class="w-6 h-6 mb-2 opacity-50" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4" />
+                        </svg>
+                        <span class="text-[10px] font-black uppercase tracking-widest">Drop Here</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Create / Edit Modal -->
+<app-modal [isOpen]="isCreateModalOpen" [title]="selectedOpportunity ? 'Edit Opportunity' : 'Add New Opportunity'"
+    (onClose)="isCreateModalOpen = false">
+    <app-opportunity-form *ngIf="isCreateModalOpen" [opportunity]="selectedOpportunity || undefined"
+        (onSave)="handleSave($event)"></app-opportunity-form>
+    <div footer></div>
+</app-modal>

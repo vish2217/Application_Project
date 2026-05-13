@@ -1,0 +1,38 @@
+<h2 mat-dialog-title>{{ title }}</h2>
+
+<mat-dialog-content>
+    <form [formGroup]="form" class="activity-form">
+
+        <mat-form-field appearance="outline" class="full-width">
+            <mat-label>Subject</mat-label>
+            <input matInput formControlName="subject" placeholder="e.g. Follow up on proposal" required>
+            <mat-error *ngIf="form.get('subject')?.hasError('required')">Subject is required</mat-error>
+            <mat-error *ngIf="form.get('subject')?.hasError('maxlength')">Subject cannot exceed 200
+                characters</mat-error>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="full-width">
+            <mat-label>Due Date</mat-label>
+            <input matInput [matDatepicker]="picker" formControlName="dueDate" [required]="data.type === ActivityType.Task || data.type === ActivityType.Meeting">
+            <mat-hint>MM/DD/YYYY</mat-hint>
+            <mat-datepicker-toggle matIconSuffix [for]="picker"></mat-datepicker-toggle>
+            <mat-datepicker #picker></mat-datepicker>
+            <mat-error *ngIf="form.get('dueDate')?.hasError('required')">Due Date is required</mat-error>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="full-width">
+            <mat-label>Description (Optional)</mat-label>
+            <textarea matInput formControlName="description" rows="4" placeholder="Add notes here..."></textarea>
+            <mat-error *ngIf="form.get('description')?.hasError('maxlength')">Description cannot exceed 2000
+                characters</mat-error>
+        </mat-form-field>
+
+    </form>
+</mat-dialog-content>
+
+<mat-dialog-actions align="end">
+    <button mat-button mat-dialog-close [disabled]="isSubmitting">Cancel</button>
+    <button mat-flat-button color="primary" [disabled]="form.invalid || isSubmitting" (click)="onSubmit()">
+        {{ isSubmitting ? 'Saving...' : 'Save' }}
+    </button>
+</mat-dialog-actions>

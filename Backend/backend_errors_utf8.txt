@@ -1,0 +1,8 @@
+﻿E:\application project\Crm.Enterprise\Backend\src\Crm.Application\Activities\Queries\GetMyTasks\GetMyTasksQueryHandler.cs(24,41): error CS1061: 'IActivityRepository' does not contain a definition for 'Query' and no accessible extension method 'Query' accepting a first argument of type 'IActivityRepository' could be found (are you missing a using directive or an assembly reference?) [E:\application project\Crm.Enterprise\Backend\src\Crm.Application\Crm.Application.csproj]
+E:\application project\Crm.Enterprise\Backend\src\Crm.Application\Activities\Queries\GetActivities\GetActivitiesQueryHandler.cs(22,41): error CS1061: 'IActivityRepository' does not contain a definition for 'Query' and no accessible extension method 'Query' accepting a first argument of type 'IActivityRepository' could be found (are you missing a using directive or an assembly reference?) [E:\application project\Crm.Enterprise\Backend\src\Crm.Application\Crm.Application.csproj]
+
+Build FAILED.
+    6 Warning(s)
+    2 Error(s)
+
+Time Elapsed 00:00:01.86

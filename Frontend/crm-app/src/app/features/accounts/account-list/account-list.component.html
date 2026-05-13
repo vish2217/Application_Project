@@ -1,0 +1,57 @@
+<div class="h-full animate-fade-in relative">
+    <!-- Decorative element -->
+    <div
+        class="absolute top-0 left-0 w-[400px] h-[400px] bg-secondary-400/5 blur-[100px] rounded-full pointer-events-none mix-blend-multiply">
+    </div>
+
+    <div class="sm:flex sm:items-center justify-between mb-10 relative z-10">
+        <div class="sm:flex-auto">
+            <div class="flex items-center gap-4 mb-2">
+                <div
+                    class="p-3 bg-secondary-50 rounded-2xl text-secondary-600 shadow-sm border border-secondary-100/50">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                            d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                    </svg>
+                </div>
+                <h1 class="text-3xl font-black text-gray-900 font-display tracking-tight">Accounts</h1>
+            </div>
+            <p class="mt-2 text-sm text-gray-500 font-medium ml-14">
+                Manage your client companies and their associated details.
+            </p>
+        </div>
+        <div class="mt-4 sm:mt-0 sm:ml-16 sm:flex-none">
+            <button type="button" (click)="isCreateModalOpen = true"
+                class="inline-flex items-center justify-center rounded-2xl border border-transparent bg-primary-600 px-6 py-3 text-sm font-bold text-white shadow-soft hover:bg-primary-700 hover:shadow-lg hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2 transition-all duration-300 active:translate-y-0 shadow-primary-500/30">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 opacity-90" viewBox="0 0 20 20"
+                    fill="currentColor">
+                    <path fill-rule="evenodd"
+                        d="M10 3a1 1 0 011 1v5h5a1 1 0 110 2h-5v5a1 1 0 11-2 0v-5H4a1 1 0 110-2h5V4a1 1 0 011-1z"
+                        clip-rule="evenodd" />
+                </svg>
+                Add New Account
+            </button>
+        </div>
+    </div>
+
+    <div class="relative z-10">
+        <app-data-table [columns]="accountColumns" [data]="accounts" [totalItems]="accounts.length"
+            (onRowClick)="handleRowAction($event)">
+        </app-data-table>
+    </div>
+</div>
+
+<!-- Details Modal -->
+<app-modal [isOpen]="isDetailsModalOpen" [title]="'Account Details'" (onClose)="isDetailsModalOpen = false">
+    <app-entity-details *ngIf="selectedAccount" [title]="selectedAccount.name"
+        [subtitle]="selectedAccount.industry || 'No Industry'" [fields]="accountFields">
+        <app-activity-timeline [accountId]="selectedAccount.id"></app-activity-timeline>
+    </app-entity-details>
+    <div footer></div>
+</app-modal>
+
+<!-- Create Modal -->
+<app-modal [isOpen]="isCreateModalOpen" [title]="'Add New Account'" (onClose)="isCreateModalOpen = false">
+    <app-account-form (onSave)="handleSave($event)"></app-account-form>
+    <div footer></div>
+</app-modal>

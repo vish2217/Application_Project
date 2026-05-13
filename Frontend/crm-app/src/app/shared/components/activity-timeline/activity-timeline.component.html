@@ -1,0 +1,59 @@
+<div class="activity-timeline-container mat-elevation-z1">
+    <div class="timeline-header">
+        <h3>Activity History</h3>
+
+        <button mat-flat-button color="primary" [matMenuTriggerFor]="addMenu">
+            <mat-icon>add</mat-icon> Log Activity
+        </button>
+        <mat-menu #addMenu="matMenu">
+            <button mat-menu-item (click)="openLogActivity(ActivityType.Task)">
+                <mat-icon>check_circle</mat-icon> Create Task
+            </button>
+            <button mat-menu-item (click)="openLogActivity(ActivityType.Call)">
+                <mat-icon>phone</mat-icon> Log a Call
+            </button>
+            <button mat-menu-item (click)="openLogActivity(ActivityType.Meeting)">
+                <mat-icon>event</mat-icon> Log a Meeting
+            </button>
+            <button mat-menu-item (click)="openLogActivity(ActivityType.Email)">
+                <mat-icon>email</mat-icon> Log an Email
+            </button>
+        </mat-menu>
+    </div>
+
+    <div class="timeline-loading" *ngIf="isLoading">
+        Loading activities...
+    </div>
+
+    <div class="timeline-empty" *ngIf="!isLoading && activities.length === 0">
+        <mat-icon>post_add</mat-icon>
+        <p>No activity recorded yet. Start by logging a call, meeting, email, or creating a task.</p>
+    </div>
+
+    <div class="timeline-list" *ngIf="!isLoading && activities.length > 0">
+        <div class="timeline-item" *ngFor="let activity of activities">
+            <div class="timeline-icon"
+                [ngClass]="{'is-completed': activity.isCompleted, 'is-task': activity.type === ActivityType.Task}">
+                <mat-icon>{{ getIcon(activity.type) }}</mat-icon>
+            </div>
+            <div class="timeline-content">
+                <div class="timeline-content-header">
+                    <strong>{{ activity.subject }}</strong>
+                    <span class="timeline-date">{{ activity.createdAt | date:'MMM d, y, h:mm a' }}</span>
+                </div>
+                <p class="timeline-description" *ngIf="activity.description">{{ activity.description }}</p>
+
+                <div class="timeline-actions" *ngIf="activity.type === ActivityType.Task && !activity.isCompleted">
+                    <span class="due-date" *ngIf="activity.dueDate">Due: {{ activity.dueDate | date:'mediumDate'
+                        }}</span>
+                    <button mat-stroked-button color="primary" class="complete-btn" (click)="completeTask(activity.id)">
+                        Mark Complete
+                    </button>
+                </div>
+                <div class="timeline-actions" *ngIf="activity.type === ActivityType.Task && activity.isCompleted">
+                    <span class="completed-badge"><mat-icon>done</mat-icon> Completed</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

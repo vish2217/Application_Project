@@ -1,0 +1,156 @@
+.activity-timeline-container {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 20px;
+
+    .timeline-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20px;
+
+        h3 {
+            margin: 0;
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+    }
+
+    .timeline-empty {
+        text-align: center;
+        padding: 30px;
+        color: #888;
+
+        mat-icon {
+            font-size: 40px;
+            width: 40px;
+            height: 40px;
+            margin-bottom: 15px;
+            opacity: 0.5;
+        }
+    }
+
+    .timeline-list {
+        position: relative;
+        padding-left: 15px;
+
+        &::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 27px;
+            width: 2px;
+            background: #eee;
+        }
+    }
+
+    .timeline-item {
+        display: flex;
+        margin-bottom: 25px;
+        position: relative;
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+    }
+
+    .timeline-icon {
+        width: 26px;
+        height: 26px;
+        border-radius: 50%;
+        background: #e0f2f1;
+        color: #00897b;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 15px;
+        z-index: 1;
+
+        mat-icon {
+            font-size: 14px;
+            width: 14px;
+            height: 14px;
+        }
+
+        &.is-task {
+            background: #e3f2fd;
+            color: #1976d2;
+        }
+
+        &.is-completed {
+            background: #e8f5e9;
+            color: #388e3c;
+        }
+    }
+
+    .timeline-content {
+        flex: 1;
+        background: #fafafa;
+        border: 1px solid #eee;
+        border-radius: 6px;
+        padding: 15px;
+
+        .timeline-content-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+
+            strong {
+                font-weight: 500;
+            }
+
+            .timeline-date {
+                font-size: 0.85rem;
+                color: #888;
+            }
+        }
+
+        .timeline-description {
+            margin: 0;
+            color: #555;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            white-space: pre-wrap;
+        }
+
+        .timeline-actions {
+            margin-top: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            .due-date {
+                font-size: 0.85rem;
+                color: #e53935;
+                font-weight: 500;
+                background: #ffebee;
+                padding: 4px 8px;
+                border-radius: 4px;
+            }
+
+            .completed-badge {
+                display: inline-flex;
+                align-items: center;
+                background: #e8f5e9;
+                color: #388e3c;
+                padding: 4px 8px;
+                border-radius: 4px;
+                font-size: 0.85rem;
+                font-weight: 500;
+
+                mat-icon {
+                    font-size: 14px;
+                    width: 14px;
+                    height: 14px;
+                    margin-right: 4px;
+                }
+            }
+
+            .complete-btn {
+                margin-left: auto;
+            }
+        }
+    }
+}

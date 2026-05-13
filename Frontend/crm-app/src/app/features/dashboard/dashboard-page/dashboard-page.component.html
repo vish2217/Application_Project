@@ -1,0 +1,124 @@
+<div class="dashboard-wrapper px-10 py-8 space-y-8">
+
+    <!-- HEADER -->
+    <div class="flex items-center justify-between">
+        <div>
+            <h1 class="text-2xl font-semibold text-white">
+                Executive Overview
+            </h1>
+            <p class="text-sm text-slate-400 mt-1">
+                Real-time CRM performance snapshot
+            </p>
+        </div>
+
+        <div class="flex gap-3">
+            <button class="secondary-btn">
+                Export Stats
+            </button>
+
+            <button [routerLink]="['/leads']" class="primary-btn">
+                Create Lead
+            </button>
+        </div>
+    </div>
+
+    <!-- METRICS -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        @for (metric of metrics; track metric.label) {
+        <div class="metric-card">
+
+            <div class="flex items-center justify-between mb-4">
+                <div class="metric-icon" [class]="metric.bgClass">
+                    <svg [class]="'w-5 h-5 ' + metric.iconClass" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                        [innerHTML]="metric.iconPath"></svg>
+                </div>
+
+                <span [class]="'trend-pill ' + (metric.trendUp ? 'trend-up' : 'trend-down')">
+                    {{ metric.trend }}
+                </span>
+            </div>
+
+            <p class="metric-label">{{ metric.label }}</p>
+            <h2 class="metric-value">{{ metric.value }}</h2>
+        </div>
+        }
+    </div>
+
+    <!-- MAIN GRID -->
+    <div class="grid grid-cols-1 lg:grid-cols-4 gap-8">
+
+        <!-- ACTIVITY -->
+        <div class="lg:col-span-3 glass-card">
+
+            <div class="card-header">
+                <h3 class="text-sm font-semibold text-white">Recent Activity</h3>
+                <button class="text-xs text-primary-400 hover:text-primary-300">
+                    View all →
+                </button>
+            </div>
+
+            <div class="divide-y divide-slate-800">
+                @for (activity of activities; track activity.id) {
+                <div class="activity-row">
+                    <img class="avatar"
+                        [src]="'https://ui-avatars.com/api/?name=' + activity.user + '&background=random&bold=true'">
+
+                    <div class="flex-1">
+                        <p class="activity-text">
+                            <span class="font-semibold text-white">{{ activity.user }}</span>
+                            {{ activity.action }}
+                            <span class="highlight-link">{{ activity.target }}</span>
+                        </p>
+                        <p class="activity-time">{{ activity.time }}</p>
+                    </div>
+
+                    <span class="category-pill">
+                        {{ activity.category }}
+                    </span>
+                </div>
+                }
+            </div>
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div class="space-y-8">
+
+            <!-- TASKS -->
+            <!-- TASKS WIDGET -->
+            <app-my-tasks-widget></app-my-tasks-widget>
+
+            <!-- PIPELINE -->
+            <div class="glass-card">
+
+                <h3 class="text-sm font-semibold text-white mb-6">
+                    Pipeline Health
+                </h3>
+
+                <div class="mb-6">
+                    <div class="flex justify-between mb-2 text-sm">
+                        <span class="text-slate-400">Sales Target (Win Rate)</span>
+                        <span class="font-medium text-primary-400">{{ pipelineTarget }}%</span>
+                    </div>
+
+                    <div class="progress-bar">
+                        <div class="progress-fill" [style.width.%]="pipelineTarget"></div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-6 pt-6 border-t border-slate-800">
+                    <div>
+                        <p class="stat-label">Converted</p>
+                        <p class="stat-value">{{ convertedCount }}</p>
+                    </div>
+
+                    <div>
+                        <p class="stat-label">Avg Deal Size</p>
+                        <p class="stat-value">${{ avgDealSize | number:'1.0-0' }}</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</div>
